@@ -1,5 +1,4 @@
 # AWS-EC2-MonitoringSystem-with-backup
-# EC2 Monitoring and Automated Backup on AWS
 
 An Nginx server on EC2 with email alerts and nightly automated log backups to S3.
 
