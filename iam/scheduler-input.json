@@ -1,0 +1,5 @@
+{
+  "DocumentName": "AWS-RunShellScript",
+  "InstanceIds": ["INSTANCE_ID"],
+  "Parameters": { "commands": ["/usr/local/bin/backup.sh"] }
+}
